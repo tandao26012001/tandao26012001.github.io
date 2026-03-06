@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Developer - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        :root {
+            --swiper-theme-color: #3caff6;
+        }
+
+        .swiper {
+            width: 100%;
+            padding-bottom: 50px !important;
+        }
+
+        .swiper-slide {
+            height: auto;
+        }
+
+        .swiper-pagination-bullet {
+            width: 8px;
+            height: 8px;
+            background: #94a3b8;
+            opacity: 1;
+            transition: all 0.3s ease;
+        }
+
+        .swiper-pagination-bullet-active {
+            width: 32px;
+            border-radius: 4px;
+            background: #3caff6;
+        }
+
+        .project-nav-btn:hover {
+            background-color: #3caff6;
+            color: #101b22;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3caff6",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101b22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+        <!-- Top Navigation -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+            <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-3xl">developer_mode_tv</span>
+                    <h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white uppercase">Developer
+                    </h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#about">Giới thiệu</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#skills">Kỹ năng</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#experience">Kinh
+                        nghiệm</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#projects">Dự án</a>
+                    <a class="px-5 py-2 bg-primary text-background-dark rounded-lg text-sm font-bold hover:opacity-90 transition-all"
+                        href="#contact">Liên hệ</a>
+                </nav>
+                <button class="md:hidden text-slate-900 dark:text-white">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </header>
+        <main class="flex-1">
+            <!-- Hero Section -->
+            <section class="max-w-[1200px] mx-auto px-6 py-16 md:py-24" id="about">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1 flex flex-col gap-6">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider w-fit">
+                            <span class="relative flex h-2 w-2">
+                                <span
+                                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                            </span>
+                            Sẵn sàng cho các dự án mới
+                        </div>
+                        <h1
+                            class="text-4xl md:text-6xl font-black leading-tight tracking-tight text-slate-900 dark:text-white">
+                            Lập trình viên &amp; <br /><span class="text-primary">Tối ưu Vận hành</span>
+                        </h1>
+                        <p class="text-lg text-slate-600 dark:text-slate-400 max-w-xl">
+                            "Fullstack Freelancer: Từ Web, WinForms đến Hệ sinh thái Automation"
+                            <br>
+                            Tôi là một người yêu thích việc giải quyết các bài toán logic bằng công nghệ. Hành trình của
+                            tôi trải dài từ việc xây dựng những Website mượt mà, các phần mềm WinForms (C#) quản trị dữ
+                            liệu chặt chẽ, cho đến việc làm chủ các luồng Automation phức tạp trên n8n để tối ưu hóa
+                            tương tác MXH (TikTok, Facebook).
+                            <br>
+                            Dù là một dự án học thuật có độ khó cao hay một yêu cầu Freelance thực chiến, tôi luôn tiếp
+                            cận bằng quy trình bài bản: Phân tích bài toán - Đề xuất giải pháp tối ưu - Thực thi với
+                            hiệu suất cao nhất. Tôi tin rằng sự đa năng chính là chìa khóa để mang lại giải pháp toàn
+                            diện nhất cho mọi khách hàng.
+                        </p>
+                        <div class="flex flex-wrap gap-4 mt-4">
+                            <a class="px-8 py-4 bg-primary text-background-dark rounded-xl font-bold hover:scale-105 transition-transform flex items-center gap-2"
+                                href="#projects">
+                                Xem dự án <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                            <a class="px-8 py-4 border border-slate-300 dark:border-slate-700 rounded-xl font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                                href="#experience">
+                                Kinh nghiệm
+                            </a>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2 relative">
+                        <div class="absolute -inset-4 bg-primary/20 rounded-full blur-3xl opacity-30"></div>
+                        <div
+                            class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Modern professional programmer workspace with multiple screens and code"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Tech Stack -->
+            <section class="bg-slate-50 dark:bg-slate-900/50 py-20" id="skills">
+                <div class="max-w-[1200px] mx-auto px-6 text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4">Kỹ năng chuyên môn</h2>
+                    <p class="text-slate-600 dark:text-slate-400">Những công cụ và công nghệ tôi sử dụng để giải quyết
+                        bài toán doanh nghiệp</p>
+                </div>
+                <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">code</span>
+                        <div>
+                            <h3 class="font-bold text-sm">C#</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">code</span>
+                        <div>
+                            <h3 class="font-bold text-sm">Java</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">code</span>
+                        <div>
+                            <h3 class="font-bold text-sm">VB.Net</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">database</span>
+                        <div>
+                            <h3 class="font-bold text-sm">SQL Server, MySQL, PostgreSQL</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">terminal</span>
+                        <div>
+                            <h3 class="font-bold text-sm">ASP.NET Core (MVC, Web API)</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">terminal</span>
+                        <div>
+                            <h3 class="font-bold text-sm">.NET Core</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">terminal</span>
+                        <div>
+                            <h3 class="font-bold text-sm">Entity Framework Core</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">terminal </span>
+                        <div>
+                            <h3 class="font-bold text-sm">Bootstrap</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">desktop_windows</span>
+                        <div>
+                            <h3 class="font-bold text-sm">WPF</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">desktop_windows</span>
+                        <div>
+                            <h3 class="font-bold text-sm">WinForms</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">psychology</span>
+                        <div>
+                            <h3 class="font-bold text-sm">Automation (workflow n8n, tự động hóa quy trình mạng xã hội và
+                                nghiệp vụ.)</h3>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center gap-4 hover:border-primary/50 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-4xl">psychology</span>
+                        <div>
+                            <h3 class="font-bold text-sm">AI Integration (Tích hợp LLM "Gemini, ChatGPT API" xây dựng
+                                chatbot và xử lý dữ liệu thông minh.)</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Work Experience -->
+            <section class="py-20 max-w-[900px] mx-auto px-6" id="experience">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4">Kinh nghiệm làm việc</h2>
+                </div>
+                <div class="space-y-12">
+                    <div class="relative pl-8 border-l-2 border-primary/30">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary ring-4 ring-primary/20">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <span class="text-sm font-bold text-primary uppercase">Freelancer (06/2025 - Nay)</span>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Automation (n8n): Thiết kế các Workflow thông minh kết nối API đa nền tảng. Tự động hóa
+                                việc thu thập "lead" từ TikTok/FB, phản hồi khách hàng tức thì và đồng bộ dữ liệu về hệ
+                                thống quản trị mà không cần can thiệp thủ công.
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Web Development: Phát triển các website (Ecommerce/Workflow Management) hiện đại bằng
+                                React/Next.js. Tập trung vào tốc độ tải trang cực nhanh, giao diện chuẩn UX/UI và tích
+                                hợp sâu với các hệ thống tự động hóa. </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Desktop Software (C# WinForms): Xây dựng các phần mềm quản lý nội bộ mạnh mẽ (như hệ
+                                thống bán vé, quản lý kho). Đây là "trạm chỉ huy" ổn định, xử lý logic dữ liệu phức tạp
+                                và đảm bảo tính toàn vẹn thông tin cho doanh nghiệp trên môi trường Windows.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-slate-200 dark:border-slate-800">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary ring-4 ring-primary/20">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <span class="text-sm font-bold text-primary uppercase">Nhân viên IT (06/2022 -
+                                06/2025)</span>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Trường Đại học Tư thục Quốc tế
+                                Sài Gòn </h3>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Quản trị nội dung cho hệ thống website của trường gồm (siu.edu.vn/
+                                asianschool.edu.vn/review.siu.edu.vn), xử lý trung bình 100+bài viết và cập nhật sản
+                                phẩm mỗi tháng, đảm bảo 100% nội dung hiển thị chính xác và đúng tiến độ
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Đề xuất và trực tiếp triển khai cải tiến giao diện cho các trang tuyển sinh, góp phần
+                                tăng 15% tỷ lệ tương tác của người dùng trên trang (dựa trên dữ liệu Google Analytics).
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Quản lý hệ thống CMS, xử lý lỗi dữ liệu hiển thị, đảm bảo tính chính xác và tính nhất
+                                quán.
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Xây dựng bộ tài liệu hướng dẫn quản trị website chi tiết, giúp giảm thời gian đào tạo
+                                cho nhân sự mới và hỗ trợ kỹ thuật kịp thời cho các cán bộ nhân viên các phòng ban.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-slate-200 dark:border-slate-800">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <span class="text-sm font-bold text-primary uppercase">Internship (2 tháng)</span>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white">FPT Software</h3>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Hoàn thành chương trình đào tạo thực tập sinh và ứng dụng thành thạo .NET, C# để đóng
+                                góp xây dựng trang giao diện/tính năng
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Học hỏi và thực hành quy trình làm việc
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Tham gia phát triển và hỗ trợ kiểm tra mã nguồn cho các module tính năng của dự án, phối
+                                hợp cùng team xử lý lỗi (bugs) trong quá trình thử nghiệm.
+                            </p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">
+                                Làm quen với công cụ quản lý công việc Git/GitLab​​​
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Projects -->
+            <section class="bg-slate-50 dark:bg-slate-900/50 py-20" id="projects">
+                <div class="max-w-[1200px] mx-auto px-6">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                        <div>
+                            <h2 class="text-3xl font-bold mb-4">Dự án tiêu biểu</h2>
+                            <p class="text-slate-600 dark:text-slate-400">Các giải pháp thực tế đã được triển khai</p>
+                        </div>
+                        <div class="flex items-center gap-4 bg-primary/10 border border-primary/20 p-4 rounded-xl">
+                            <span class="material-symbols-outlined text-primary">info</span>
+                            <p class="text-xs text-primary max-w-xs font-medium">Lưu ý: Do một số dự án chỉ là BTL, tôi
+                                cung cấp Video Demo và mã nguồn GitHub bên dưới.</p>
+                        </div>
+                    </div>
+                    <!-- Highlight Project Card -->
+                    <div class="relative group/slider">
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <!-- Project Slide 1 -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Hệ Thống Tích Hợp AI Chatbot &
+                                                        Automation Workflow Đa Nền Tảng (Web, Facebook, TikTok)</h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">n8n
+                                                            (Workflow Automation)</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">Gemini
+                                                            AI (Google AI Studio)</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">Perplexity</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">Webhook</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">API
+                                                            (Facebook Graph API, TikTok API)</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Dự án tập
+                                                            trung giải quyết bài toán 'hallucination' (ảo giác AI) và
+                                                            tính bảo mật khi triển khai chatbot cho doanh nghiệp. Tôi đã
+                                                            triển khai giải pháp sử dụng kiến trúc RAG
+                                                            (Retrieval-Augmented Generation) kết hợp với các Agentic
+                                                            Workflows để AI không chỉ trả lời mà còn thực hiện được các
+                                                            tác vụ như chốt đơn, kiểm tra tồn kho và đẩy dữ liệu trực
+                                                            tiếp về CRM. Hệ thống được kết nối đa nền tảng qua Webhook
+                                                            và API tùy chỉnh cho TikTok Shop và Meta API. Kết quả đạt
+                                                            được là tốc độ phản hồi dưới 1 giây, độ chính xác thông tin
+                                                            đạt 98% và giúp doanh nghiệp tự động hóa hoàn toàn phễu thu
+                                                            thập leads, tăng 25% tỷ lệ chuyển đổi từ tin nhắn sang đơn
+                                                            hàng.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 2 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Website Thương Mại Điện Tử
+                                                        Bán Hàng Online</h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">ASP.NET
+                                                            Core + MVC</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">SQL
+                                                            Server</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">HTML/CSS/JS/Bootstrap</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Dự án
+                                                            E-commerce này là lời giải cho bài toán nâng cao trải nghiệm
+                                                            mua sắm số hóa. Bằng việc ứng dụng các công nghệ tiên tiến
+                                                            nhất hiện nay, tôi đã tạo ra một giao diện mua sắm tinh tế,
+                                                            tối ưu trên mọi thiết bị với quy trình thanh toán được đơn
+                                                            giản hóa tối đa. Kết quả không chỉ dừng lại ở một website
+                                                            đẹp, mà là một hệ thống có hiệu suất vượt trội: tải trang
+                                                            tức thì, bảo mật tuyệt đối và thúc đẩy tăng trưởng doanh số
+                                                            thực tế cho thương hiệu</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 3 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Website Thương Mại Điện Tử
+                                                        Chuyên Về Giày Dép</h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">JavaScript</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">CSS,HTML,SCSS</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">C#</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Đây là dự
+                                                            án BTL kết thúc học phần, tập trung vào việc xây dựng một hệ
+                                                            thống TMĐT giày dép hoàn chỉnh từ con số 0. Bài toán cốt lõi
+                                                            là quản lý hàng ngàn biến thể sản phẩm (SKU) phức tạp theo
+                                                            size và màu sắc, cùng việc đảm bảo tính đồng nhất của giỏ
+                                                            hàng. Tôi đã đưa ra giải pháp thiết kế cơ sở dữ liệu quan hệ
+                                                            tối ưu, kết hợp với các RESTful API để xử lý luồng đặt hàng
+                                                            và lọc sản phẩm thông minh. Kết quả là một Web App vận hành
+                                                            ổn định, xử lý mượt mà các tác vụ từ đăng ký, quản lý kho
+                                                            đến thanh toán, giúp tôi đạt điểm tối đa cho học phần và nắm
+                                                            vững quy trình phát triển sản phẩm thực tế.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 4 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Ứng Dụng Quản Lý Quy Trình Công
+                                                        Việc</h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">C#</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">SQL
+                                                            Server</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">ASP.NET
+                                                            Core</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Đối mặt
+                                                            với bài toán về tính đồng bộ dữ liệu và quản lý trạng thái
+                                                            phức tạp (State Management) trong một quy trình làm việc đa
+                                                            bước, tôi đã triển khai giải pháp xây dựng hệ thống Workflow
+                                                            Management sử dụng [Tech Stack của bạn]. Hệ thống được thiết
+                                                            kế với cơ sở dữ liệu chặt chẽ, hỗ trợ cập nhật trạng thái
+                                                            thời gian thực và tự động hóa các thông báo khi có thay đổi
+                                                            trong quy trình. Kết quả là một nền tảng có khả năng xử lý
+                                                            logic nghiệp vụ ổn định, giao diện mượt mà và giúp tôi làm
+                                                            chủ kỹ thuật xử lý bất đồng bộ cũng như thiết kế API chuẩn
+                                                            RESTful.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/workflow-management.git"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 5 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Quản Lý Hệ Thống Bán Vé Máy Bay
+                                                    </h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">.NET
+                                                            Core</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">SQL
+                                                            Server</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Với bài
+                                                            toán là làm sao để người dùng không bị 'ngộp' trước hàng tá
+                                                            thông tin chuyến bay và hoàn thành việc đặt vé trong thời
+                                                            gian ngắn nhất, tôi đã triển khai giải pháp thiết kế giao
+                                                            diện theo luồng (Progressive Discovery). Hệ thống tích hợp
+                                                            bộ lọc thông minh (giá, hãng bay, khung giờ) và quy trình
+                                                            thanh toán 3 bước tối giản. Kết quả mang lại là một sản phẩm
+                                                            BTL hoàn thiện với giao diện hiện đại, tối ưu trải nghiệm
+                                                            người dùng trên cả Mobile và Desktop, đồng thời mô phỏng
+                                                            chính xác quy trình vận hành của các nền tảng OTA (Online
+                                                            Travel Agent) thực tế.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 6 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Website Thương Mại Điện Tử
+                                                        Chuyên Về Sản Phẩm Nông Nghiệp
+                                                    </h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">Java</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">MySQL</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Dự án BTL
+                                                            này tập trung giải quyết bài toán minh bạch nguồn gốc và
+                                                            quản lý đặc thù của ngành nông sản sạch (hạn sử dụng ngắn,
+                                                            biến thể sản phẩm phức tạp). Tôi đã triển khai giải pháp
+                                                            Full-stack dựa trên nền tảng Java Spring Boot và MySQL, xây
+                                                            dựng hệ thống quản lý tồn kho thông minh kết hợp với quy
+                                                            trình đặt hàng chuẩn RESTful API và bảo mật qua Spring
+                                                            Security. Kết quả mang lại là một website thương mại điện tử
+                                                            vận hành ổn định, xử lý dữ liệu chặt chẽ từ khâu đặt hàng
+                                                            đến quản trị, giúp tôi làm chủ kiến trúc phần mềm hiện đại
+                                                            và đạt kết quả xuất sắc trong học phần.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Project Slide 7 (Example Duplicate) -->
+                                <div class="swiper-slide">
+                                    <div
+                                        class="bg-white dark:bg-background-dark rounded-3xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-xl">
+                                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                                            <div class="p-8 md:p-12 flex flex-col gap-8">
+                                                <div>
+                                                    <h3 class="text-3xl font-bold mb-2">Ứng Dụng Quản Lý Phòng Karaoke
+                                                    </h3>
+                                                    <div class="flex flex-wrap gap-2 mb-6">
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">.NET
+                                                            WinForms</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">C#</span>
+                                                        <span
+                                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 rounded text-xs">SQL
+                                                            Server</span>
+                                                    </div>
+                                                </div>
+                                                <div class="grid grid-cols-1">
+                                                    <div class="flex flex-col gap-2">
+                                                        <div
+                                                            class="flex items-center gap-2 text-primary font-bold text-sm">
+                                                            Bài toán - Giải pháp - Kết quả
+                                                        </div>
+                                                        <p class="text-sm text-slate-600 dark:text-slate-400">Dự án BTL
+                                                            này giải quyết bài toán quản lý trạng thái phòng và tính
+                                                            tiền giờ phức tạp tại các quán Karaoke vốn dễ sai sót khi
+                                                            làm thủ công. Tôi đã xây dựng giải pháp phần mềm Desktop
+                                                            bằng C# WinForms và SQL Server, tích hợp thuật toán tự động
+                                                            tính phí theo thời gian thực và quản lý dịch vụ đi kèm. Kết
+                                                            quả là một hệ thống vận hành ổn định, hỗ trợ in hóa đơn
+                                                            chuyên nghiệp và báo cáo doanh thu chính xác, giúp tôi làm
+                                                            chủ tư duy lập trình hướng đối tượng (OOP) và thiết kế cơ sở
+                                                            dữ liệu quan hệ chặt chẽ.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex gap-4 mt-4">
+                                                    <button
+                                                        class="flex-1 py-3 bg-primary text-background-dark text-center font-bold rounded-xl hover:opacity-90 flex items-center justify-center gap-2"
+                                                        data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                        <span class="material-symbols-outlined">play_circle</span> Video
+                                                        Demo
+                                                    </button>
+                                                    <a class="flex-1 py-3 border border-slate-300 dark:border-slate-700 text-center font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-center gap-2"
+                                                        href="https://github.com/tandao26012001/projectBanHang"
+                                                        target="_blank">
+                                                        <span class="material-symbols-outlined">code</span> GitHub Repo
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="bg-slate-100 dark:bg-slate-800 flex items-center justify-center p-8 lg:p-12">
+                                                <div class="relative group cursor-pointer w-full"
+                                                    data-video-src="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                                                    <img class="rounded-xl shadow-lg group-hover:scale-[1.02] transition-transform w-full h-full object-cover aspect-video"
+                                                        data-alt="ERP Dashboard with analytics"
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YA_uYK8sMbpKrxxkZRuE6yeWcLXtSkXwqcTu94VD6yuEgGlUaZI4PdXswCAHejQoFIhZp9Q555j99_MlfND97o0voE_jVV2HMCd-39gENsg78orOu4MN3EciHG8_uU8llrYGCiIPdFCdf2wKKYvz4aqzOggW-2KFEncM_704jVClQmJZ1061Z6A0LeXzLVNm_huItuUHiWTNYLT64iJnoxmhfPbbrTxXXgVFj5FZ9Kl9TLU3oHWLL1-GjjPwuVRITtI5fR46ho2S" />
+                                                    <div
+                                                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 bg-background-dark/40 rounded-xl transition-opacity">
+                                                        <span
+                                                            class="material-symbols-outlined text-white text-6xl">play_circle</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Swiper Pagination -->
+                            <div class="swiper-pagination"></div>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button
+                            class="project-prev absolute left-0 top-1/2 -translate-y-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white dark:bg-background-dark shadow-lg border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-all hover:bg-primary hover:text-black z-20">
+                            <span class="material-symbols-outlined">chevron_left</span>
+                        </button>
+                        <button
+                            class="project-next absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 w-12 h-12 rounded-full bg-white dark:bg-background-dark shadow-lg border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-all hover:bg-primary hover:text-black z-20">
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- Contact Section -->
+            <section class="py-24 max-w-[1200px] mx-auto px-6" id="contact">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Liên hệ với tôi</h2>
+                    <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                        Bạn có ý tưởng dự án hoặc muốn tối ưu quy trình vận hành doanh nghiệp?
+                        Hãy kết nối với tôi qua các kênh dưới đây.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Phone -->
+                    <div
+                        class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">call</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Số điện thoại</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Sẵn sàng phản hồi cuộc gọi và tin
+                            nhắn.</p>
+                        <a href="tel:0347363130" class="text-lg font-bold text-primary hover:underline">0347363130</a>
+                    </div>
+
+                    <!-- Email -->
+                    <div
+                        class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">mail</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Email công việc</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Gửi yêu cầu dự án hoặc trao đổi công
+                            việc.</p>
+                        <a href="mailto:tandao26012001abc@gmail.com"
+                            class="text-lg font-bold text-primary hover:underline">tandao26012001abc@gmail.com</a>
+                    </div>
+
+                    <!-- Location (Keeping as requested info) -->
+                    <div
+                        class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all group">
+                        <div
+                            class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">distance</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Vị trí</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Làm việc remote hoặc gặp mặt tại
+                            TP.HCM.</p>
+                        <p class="text-lg font-bold text-slate-900 dark:text-white">Hồ Chí Minh, Việt Nam</p>
+                    </div>
+                </div>
+
+                <div
+                    class="mt-12 p-8 rounded-3xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800">
+                    <h3 class="text-2xl font-bold mb-8 text-center">Kết nối mạng xã hội</h3>
+                    <div class="flex flex-wrap justify-center gap-6">
+                        <!-- Facebook -->
+                        <a href="https://facebook.com/tandao26012001" target="_blank"
+                            class="w-14 h-14 flex items-center justify-center rounded-xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary hover:text-primary transition-all group"
+                            title="Facebook">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <!-- Zalo -->
+                        <a href="https://zalo.me/0347363130" target="_blank"
+                            class="w-14 h-14 flex items-center justify-center rounded-xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group"
+                            title="Zalo">
+                            <img src="icon/icon-zalo.jpg"
+                                class="w-8 h-8 object-contain group-hover:scale-110 transition-transform" alt="Zalo">
+                        </a>
+                        <!-- GitHub -->
+                        <a href="https://github.com/tandao26012001" target="_blank"
+                            class="w-14 h-14 flex items-center justify-center rounded-xl bg-white dark:bg-background-dark border border-slate-200 dark:border-slate-800 hover:border-primary hover:text-primary transition-all group"
+                            title="GitHub">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="border-t border-slate-200 dark:border-slate-800 py-10">
+            <div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-2xl">developer_mode_tv</span>
+                    <span class="font-bold text-slate-900 dark:text-white uppercase tracking-tighter">Developer</span>
+                </div>
+                <p class="text-sm text-slate-500">© 2026 Developer - Toàn bộ bản quyền được bảo lưu.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-background-dark/95 backdrop-blur-md transition-all duration-300 opacity-0">
+        <div class="relative w-full max-w-5xl aspect-video bg-black rounded-3xl overflow-hidden shadow-[0_0_50px_rgba(60,175,246,0.3)] border border-slate-800 scale-95 transition-transform duration-300"
+            id="modalContent">
+            <button id="closeModal"
+                class="absolute top-6 right-6 z-10 w-12 h-12 rounded-full bg-black/50 backdrop-blur-md text-white flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all group">
+                <span class="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform">close</span>
+            </button>
+            <div id="videoContainer" class="w-full h-full flex items-center justify-center">
+                <!-- Video content injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var swiper = new Swiper(".mySwiper", {
+                slidesPerView: 1,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: ".project-next",
+                    prevEl: ".project-prev",
+                },
+                breakpoints: {
+                    // when window width is >= 1024px
+                    1024: {
+                        slidesPerView: 1,
+                    }
+                }
+            });
+
+            // Video Modal Logic
+            const videoModal = document.getElementById('videoModal');
+            const modalContent = document.getElementById('modalContent');
+            const closeModal = document.getElementById('closeModal');
+            const videoContainer = document.getElementById('videoContainer');
+
+            function openVideo(videoSrc) {
+                let videoHtml = '';
+                if (videoSrc.includes('youtube.com') || videoSrc.includes('youtu.be')) {
+                    const videoId = videoSrc.split('v=')[1]?.split('&')[0] || videoSrc.split('/').pop();
+                    videoHtml = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${videoId}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+                } else if (videoSrc.includes('drive.google.com')) {
+                    // Handle Google Drive links (simplistic conversion to embed)
+                    const driveId = videoSrc.match(/\/d\/(.+?)\//)?.[1];
+                    if (driveId) {
+                        videoHtml = `<iframe src="https://drive.google.com/file/d/${driveId}/preview" class="w-full h-full" allow="autoplay"></iframe>`;
+                    } else {
+                        videoHtml = `<div class="text-white">Invalid Video Source</div>`;
+                    }
+                } else {
+                    videoHtml = `<video class="w-full h-full" controls autoplay><source src="${videoSrc}" type="video/mp4">Your browser does not support the video tag.</video>`;
+                }
+
+                videoContainer.innerHTML = videoHtml;
+                videoModal.classList.remove('hidden');
+                videoModal.classList.add('flex');
+
+                // Animate in
+                setTimeout(() => {
+                    videoModal.classList.remove('opacity-0');
+                    modalContent.classList.remove('scale-95');
+                }, 10);
+
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeVideoModal() {
+                videoModal.classList.add('opacity-0');
+                modalContent.classList.add('scale-95');
+
+                setTimeout(() => {
+                    videoModal.classList.add('hidden');
+                    videoModal.classList.remove('flex');
+                    videoContainer.innerHTML = '';
+                    document.body.style.overflow = '';
+                }, 300);
+            }
+
+            closeModal.addEventListener('click', closeVideoModal);
+            videoModal.addEventListener('click', (e) => {
+                if (e.target === videoModal) closeVideoModal();
+            });
+
+            // ESC key to close
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !videoModal.classList.contains('hidden')) {
+                    closeVideoModal();
+                }
+            });
+
+            // Bind all triggers
+            document.addEventListener('click', (e) => {
+                const trigger = e.target.closest('[data-video-src]');
+                if (trigger) {
+                    e.preventDefault();
+                    const src = trigger.getAttribute('data-video-src');
+                    if (src) openVideo(src);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
